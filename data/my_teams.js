@@ -30,7 +30,7 @@ const MY_TEAMS = {
       { id:8, zwift_id:3061506, name:'8 Ciaran LEQP', sprint:11.4, oneMin:6.9, fiveMin:5.5, twentyMin:4.5, watt:304, weight:67.0, selected: false, w5s:762, w10s:0, w15s:719, w30s:590, w1min:463, w2min:410, w5min:370, w10min:0, w20min:304, w30min:0 },
       { id:9, zwift_id:4080350, name:'Peter Thers-Sonne (LEQP)', sprint:12.7, oneMin:7.7, fiveMin:4.7, twentyMin:4.0, watt:294, weight:73.0, selected: false, w5s:928, w10s:0, w15s:859, w30s:702, w1min:565, w2min:425, w5min:345, w10min:0, w20min:294, w30min:0 },
       { id:10, zwift_id:6455259, name:'Hendo | LEQP', sprint:13.4, oneMin:6.9, fiveMin:4.5, twentyMin:3.8, watt:273, weight:71.9, selected: false, w5s:945, w10s:0, w15s:859, w30s:737, w1min:493, w2min:394, w5min:323, w10min:0, w20min:273, w30min:0 },
-      { id:11, zwift_id:7300270, name:'Gerret Kivirand  | LEQP ', sprint:13.9, oneMin:6.7, fiveMin:4.4, twentyMin:3.8, watt:301, weight:80.0, selected: false, w5s:1095, w10s:0, w15s:927, w30s:640, w1min:526, w2min:417, w5min:353, w10min:0, w20min:301, w30min:0 },
+      { id:11, zwift_id:7300270, name:'Gerret Kivirand  | LEQP ', sprint:13.9, oneMin:6.7, fiveMin:4.5, twentyMin:3.8, watt:301, weight:80.0, selected: false, w5s:1095, w10s:0, w15s:927, w30s:640, w1min:526, w2min:417, w5min:362, w10min:0, w20min:301, w30min:0 },
       { id:12, zwift_id:7524845, name:'Margus Gering', sprint:11.8, oneMin:6.5, fiveMin:4.4, twentyMin:3.7, watt:332, weight:89.0, selected: false, w5s:1052, w10s:0, w15s:979, w30s:761, w1min:582, w2min:478, w5min:388, w10min:0, w20min:332, w30min:0 }
     ]
   },
@@ -39,11 +39,11 @@ const MY_TEAMS = {
     captainsHTML: `<div style="display:flex;gap:16px;flex-wrap:wrap;padding:10px 14px;background:var(--surface2);border:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:0.72rem;margin-bottom:12px;align-items:center;"><div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Captain</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent2);font-weight:700">&#11088; André Hammerø Løseth</span></div></div><div style="display:flex;flex-direction:column;gap:4px;flex:2;min-width:160px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Vice Captains</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent3)">Lukas L😲😲f [LSRF.cc-LEQP]CAP</span></div></div></div>`,
     riders: [
       { id:1, zwift_id:227565, name:'Jack Phillips', sprint:11.3, oneMin:7.7, fiveMin:5.6, twentyMin:4.8, watt:298, weight:62.0, selected: false, w5s:699, w10s:0, w15s:655, w30s:559, w1min:480, w2min:385, w5min:348, w10min:0, w20min:298, w30min:0 },
-      { id:2, zwift_id:462143, name:'Unai Balenciaga ', sprint:15.4, oneMin:8.6, fiveMin:5.5, twentyMin:4.8, watt:315, weight:65.0, selected: false, w5s:1004, w10s:0, w15s:940, w30s:756, w1min:558, w2min:437, w5min:355, w10min:0, w20min:315, w30min:0 },
+      { id:2, zwift_id:462143, name:'Unai Balenciaga ', sprint:15.4, oneMin:8.6, fiveMin:5.5, twentyMin:4.8, watt:310, weight:65.0, selected: false, w5s:1004, w10s:0, w15s:940, w30s:756, w1min:558, w2min:437, w5min:355, w10min:0, w20min:310, w30min:0 },
       { id:3, zwift_id:690183, name:'Tom&aacute;s Vila Nova', sprint:0.0, oneMin:0.0, fiveMin:0.0, twentyMin:0.0, watt:0, weight:70, selected: false, w5s:0, w10s:0, w15s:0, w30s:0, w1min:0, w2min:0, w5min:0, w10min:0, w20min:0, w30min:0 },
       { id:4, zwift_id:848648, name:'Jonathan Blazevic', sprint:14.1, oneMin:7.3, fiveMin:5.1, twentyMin:4.3, watt:339, weight:79.0, selected: false, w5s:1116, w10s:0, w15s:916, w30s:664, w1min:575, w2min:488, w5min:400, w10min:0, w20min:339, w30min:0 },
       { id:5, zwift_id:2363117, name:'Trevor Burd', sprint:12.4, oneMin:6.9, fiveMin:4.0, twentyMin:3.4, watt:304, weight:90.3, selected: false, w5s:1120, w10s:0, w15s:783, w30s:684, w1min:622, w2min:544, w5min:362, w10min:0, w20min:304, w30min:0 },
-      { id:6, zwift_id:2456902, name:'Andr&eacute; LEQP', sprint:12.0, oneMin:8.5, fiveMin:5.5, twentyMin:4.8, watt:363, weight:76.0, selected: false, w5s:911, w10s:0, w15s:863, w30s:766, w1min:648, w2min:522, w5min:421, w10min:0, w20min:363, w30min:0 },
+      { id:6, zwift_id:2456902, name:'Andr&eacute; LEQP', sprint:12.5, oneMin:8.5, fiveMin:5.5, twentyMin:4.8, watt:363, weight:76.0, selected: false, w5s:949, w10s:0, w15s:863, w30s:766, w1min:648, w2min:522, w5min:421, w10min:0, w20min:363, w30min:0 },
       { id:7, zwift_id:2978645, name:'Eduardo Juez', sprint:17.0, oneMin:9.0, fiveMin:5.4, twentyMin:4.5, watt:335, weight:74.0, selected: false, w5s:1257, w10s:0, w15s:1057, w30s:834, w1min:669, w2min:517, w5min:398, w10min:0, w20min:335, w30min:0 },
       { id:8, zwift_id:3549255, name:'K Norris LEQP', sprint:8.7, oneMin:6.4, fiveMin:4.9, twentyMin:4.5, watt:326, weight:71.8, selected: false, w5s:624, w10s:0, w15s:600, w30s:514, w1min:459, w2min:403, w5min:351, w10min:0, w20min:326, w30min:0 },
       { id:9, zwift_id:6997704, name:'Martino Manno (LEQP)', sprint:6.9, oneMin:6.6, fiveMin:5.0, twentyMin:3.8, watt:277, weight:73.0, selected: false, w5s:507, w10s:0, w15s:505, w30s:485, w1min:482, w2min:457, w5min:362, w10min:0, w20min:277, w30min:0 }
@@ -69,7 +69,7 @@ const MY_TEAMS = {
     name: "LEQP Madeleine",
     captainsHTML: `<div style="display:flex;gap:16px;flex-wrap:wrap;padding:10px 14px;background:var(--surface2);border:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:0.72rem;margin-bottom:12px;align-items:center;"><div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Captain</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent2);font-weight:700">&#11088; Jo Harris</span></div></div><div style="display:flex;flex-direction:column;gap:4px;flex:2;min-width:160px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Vice Captains</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent3)">J Baggett | LEQP</span><span style="color:var(--accent3)">. Marlijn I LEQP</span></div></div></div>`,
     riders: [
-      { id:1, zwift_id:1132683, name:'Thomas Bultjer (LEQP) ', sprint:9.3, oneMin:5.3, fiveMin:3.6, twentyMin:3.1, watt:275, weight:88.0, selected: false, w5s:815, w10s:0, w15s:769, w30s:596, w1min:463, w2min:369, w5min:319, w10min:0, w20min:275, w30min:0 }
+
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_LEQP_TOURMALET": {
@@ -83,9 +83,7 @@ const MY_TEAMS = {
     name: "LEQP Ventoux",
     captainsHTML: `<div style="display:flex;gap:16px;flex-wrap:wrap;padding:10px 14px;background:var(--surface2);border:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:0.72rem;margin-bottom:12px;align-items:center;"><div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Captain</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent2);font-weight:700">&#11088; Elena Llorente</span></div></div><div style="display:flex;flex-direction:column;gap:4px;flex:2;min-width:160px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Vice Captains</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent3)">David Boyd | LEQP</span><span style="color:var(--accent3)">Wouter Vos | LEQP</span></div></div></div>`,
     riders: [
-      { id:6, zwift_id:1597372, name:'Pedro Gutierrez ', sprint:10.9, oneMin:6.5, fiveMin:4.6, twentyMin:3.8, watt:316, weight:83.5, selected: false, w5s:914, w10s:0, w15s:834, w30s:719, w1min:542, w2min:443, w5min:386, w10min:0, w20min:316, w30min:0 },
-      { id:7, zwift_id:1889731, name:'Michael Wameling | LEQP', sprint:14.8, oneMin:5.8, fiveMin:4.6, twentyMin:4.0, watt:327, weight:81.0, selected: false, w5s:1169, w10s:0, w15s:902, w30s:685, w1min:470, w2min:437, w5min:373, w10min:0, w20min:327, w30min:0 },
-      { id:8, zwift_id:2909338, name:'kevin klomp', sprint:13.8, oneMin:6.4, fiveMin:4.5, twentyMin:3.1, watt:222, weight:72.0, selected: false, w5s:994, w10s:0, w15s:897, w30s:728, w1min:460, w2min:421, w5min:323, w10min:0, w20min:222, w30min:0 }
+
     ]
   }
 };
