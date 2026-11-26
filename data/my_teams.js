@@ -11,7 +11,7 @@ const MY_TEAMS = {
       { id:4, zwift_id:4013675, name:'jonas ruffer', sprint:7.4, oneMin:4.0, fiveMin:3.7, twentyMin:2.9, watt:271, weight:85.0, selected: false, w5s:629, w10s:0, w15s:543, w30s:437, w1min:371, w2min:350, w5min:311, w10min:0, w20min:271, w30min:0 },
       { id:5, zwift_id:4522867, name:'Mojo', sprint:11.4, oneMin:6.4, fiveMin:4.0, twentyMin:3.6, watt:363, weight:100.0, selected: false, w5s:1133, w10s:0, w15s:1027, w30s:847, w1min:639, w2min:509, w5min:404, w10min:0, w20min:363, w30min:0 },
       { id:6, zwift_id:4762368, name:'               Hajo Janssen | LEQP', sprint:11.1, oneMin:6.3, fiveMin:4.4, twentyMin:3.7, watt:273, weight:74.0, selected: false, w5s:824, w10s:0, w15s:702, w30s:639, w1min:466, w2min:405, w5min:328, w10min:0, w20min:273, w30min:0 },
-      { id:7, zwift_id:5369322, name:'James chadrides (CYE) (SP)', sprint:12.3, oneMin:6.5, fiveMin:3.8, twentyMin:3.3, watt:279, weight:84.5, selected: false, w5s:1049, w10s:0, w15s:933, w30s:801, w1min:563, w2min:397, w5min:325, w10min:0, w20min:279, w30min:0 },
+      { id:7, zwift_id:5369322, name:'James chadrides (LEQP)', sprint:12.3, oneMin:6.5, fiveMin:3.8, twentyMin:3.3, watt:279, weight:84.5, selected: false, w5s:1049, w10s:0, w15s:933, w30s:801, w1min:563, w2min:397, w5min:325, w10min:0, w20min:279, w30min:0 },
       { id:8, zwift_id:6329623, name:'Mike Thomas | LEQP', sprint:10.8, oneMin:5.9, fiveMin:4.6, twentyMin:4.1, watt:320, weight:78.5, selected: false, w5s:847, w10s:0, w15s:695, w30s:571, w1min:461, w2min:427, w5min:364, w10min:0, w20min:320, w30min:0 },
       { id:9, zwift_id:6744146, name:'Marlot | LEQP', sprint:13.1, oneMin:6.0, fiveMin:4.4, twentyMin:3.7, watt:224, weight:60.0, selected: false, w5s:789, w10s:0, w15s:698, w30s:499, w1min:358, w2min:300, w5min:264, w10min:0, w20min:224, w30min:0 }
     ]
@@ -26,7 +26,7 @@ const MY_TEAMS = {
       { id:4, zwift_id:1289526, name:'Jez Hall ', sprint:9.7, oneMin:5.6, fiveMin:4.1, twentyMin:3.6, watt:313, weight:87.0, selected: false, w5s:844, w10s:0, w15s:760, w30s:601, w1min:491, w2min:429, w5min:358, w10min:0, w20min:313, w30min:0 },
       { id:5, zwift_id:1409465, name:'Martyn Isaacson | LEQP', sprint:12.4, oneMin:6.8, fiveMin:4.3, twentyMin:3.7, watt:274, weight:74.5, selected: false, w5s:921, w10s:0, w15s:882, w30s:722, w1min:504, w2min:398, w5min:321, w10min:0, w20min:274, w30min:0 },
       { id:6, zwift_id:1569620, name:'George Dooper', sprint:9.3, oneMin:5.8, fiveMin:4.2, twentyMin:3.7, watt:306, weight:82.0, selected: false, w5s:763, w10s:0, w15s:668, w30s:563, w1min:472, w2min:404, w5min:344, w10min:0, w20min:306, w30min:0 },
-      { id:7, zwift_id:1638668, name:'Kris | LEQP ', sprint:14.9, oneMin:5.7, fiveMin:4.1, twentyMin:3.6, watt:250, weight:69.0, selected: false, w5s:1030, w10s:0, w15s:884, w30s:576, w1min:398, w2min:339, w5min:283, w10min:0, w20min:250, w30min:0 },
+      { id:7, zwift_id:1638668, name:'Kris | LEQP ', sprint:14.9, oneMin:6.0, fiveMin:4.1, twentyMin:3.6, watt:250, weight:69.0, selected: false, w5s:1030, w10s:0, w15s:884, w30s:576, w1min:413, w2min:339, w5min:283, w10min:0, w20min:250, w30min:0 },
       { id:8, zwift_id:3061506, name:'8 Ciaran LEQP', sprint:12.0, oneMin:6.9, fiveMin:5.5, twentyMin:4.5, watt:304, weight:67.0, selected: false, w5s:803, w10s:0, w15s:720, w30s:635, w1min:463, w2min:410, w5min:370, w10min:0, w20min:304, w30min:0 },
       { id:9, zwift_id:4080350, name:'Peter Thers-Sonne (LEQP)', sprint:12.7, oneMin:7.7, fiveMin:4.7, twentyMin:4.0, watt:294, weight:73.0, selected: false, w5s:928, w10s:0, w15s:859, w30s:702, w1min:565, w2min:425, w5min:345, w10min:0, w20min:294, w30min:0 },
       { id:10, zwift_id:6455259, name:'Hendo | LEQP', sprint:13.4, oneMin:6.9, fiveMin:4.5, twentyMin:3.8, watt:273, weight:71.9, selected: false, w5s:945, w10s:0, w15s:859, w30s:737, w1min:493, w2min:394, w5min:323, w10min:0, w20min:273, w30min:0 },
@@ -46,7 +46,7 @@ const MY_TEAMS = {
       { id:6, zwift_id:2456902, name:'Andr&eacute; LEQP', sprint:12.5, oneMin:8.5, fiveMin:5.5, twentyMin:4.8, watt:363, weight:76.0, selected: false, w5s:949, w10s:0, w15s:863, w30s:766, w1min:648, w2min:522, w5min:421, w10min:0, w20min:363, w30min:0 },
       { id:7, zwift_id:2978645, name:'Eduardo Juez', sprint:17.0, oneMin:9.0, fiveMin:5.4, twentyMin:4.5, watt:335, weight:74.0, selected: false, w5s:1257, w10s:0, w15s:1057, w30s:834, w1min:669, w2min:517, w5min:398, w10min:0, w20min:335, w30min:0 },
       { id:8, zwift_id:3549255, name:'K Norris LEQP', sprint:8.7, oneMin:6.4, fiveMin:4.9, twentyMin:4.5, watt:326, weight:71.8, selected: false, w5s:624, w10s:0, w15s:600, w30s:514, w1min:459, w2min:403, w5min:351, w10min:0, w20min:326, w30min:0 },
-      { id:9, zwift_id:6997704, name:'Martino Manno (LEQP)', sprint:6.9, oneMin:6.6, fiveMin:5.0, twentyMin:3.8, watt:277, weight:73.0, selected: false, w5s:507, w10s:0, w15s:505, w30s:485, w1min:482, w2min:457, w5min:362, w10min:0, w20min:277, w30min:0 }
+      { id:9, zwift_id:6997704, name:'Martino Manno (LEQP)', sprint:7.2, oneMin:6.6, fiveMin:5.5, twentyMin:4.5, watt:327, weight:73.0, selected: false, w5s:524, w10s:0, w15s:524, w30s:490, w1min:482, w2min:457, w5min:400, w10min:0, w20min:327, w30min:0 }
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_LEQP_HAUTACAM": {
@@ -61,14 +61,17 @@ const MY_TEAMS = {
       { id:6, zwift_id:3827213, name:'5.Ross Brown | LEQP', sprint:10.9, oneMin:5.7, fiveMin:4.1, twentyMin:3.5, watt:311, weight:88.2, selected: false, w5s:960, w10s:0, w15s:856, w30s:695, w1min:509, w2min:420, w5min:360, w10min:0, w20min:311, w30min:0 },
       { id:7, zwift_id:4578513, name:'1 Lisa Blackley | LEQP', sprint:10.9, oneMin:6.0, fiveMin:3.8, twentyMin:3.3, watt:225, weight:68.0, selected: false, w5s:740, w10s:0, w15s:662, w30s:516, w1min:410, w2min:306, w5min:257, w10min:0, w20min:225, w30min:0 },
       { id:8, zwift_id:4887309, name:'Tom Barnes | LEQP', sprint:13.0, oneMin:6.0, fiveMin:3.7, twentyMin:3.0, watt:267, weight:88.7, selected: false, w5s:1159, w10s:0, w15s:903, w30s:691, w1min:517, w2min:393, w5min:324, w10min:0, w20min:267, w30min:0 },
-      { id:9, zwift_id:6016552, name:'Rainer W.', sprint:9.5, oneMin:5.4, fiveMin:4.2, twentyMin:3.4, watt:241, weight:70.0, selected: false, w5s:663, w10s:0, w15s:572, w30s:521, w1min:378, w2min:323, w5min:291, w10min:0, w20min:241, w30min:0 }
+      { id:9, zwift_id:6016552, name:'Rainer W.', sprint:9.5, oneMin:5.4, fiveMin:4.2, twentyMin:3.4, watt:241, weight:70.0, selected: false, w5s:663, w10s:0, w15s:572, w30s:521, w1min:378, w2min:323, w5min:291, w10min:0, w20min:241, w30min:0 },
+      { id:10, zwift_id:6122741, name:'Henning K&uuml;hl', sprint:10.2, oneMin:5.7, fiveMin:3.7, twentyMin:3.3, watt:268, weight:82.0, selected: false, w5s:835, w10s:0, w15s:773, w30s:596, w1min:468, w2min:360, w5min:307, w10min:0, w20min:268, w30min:0 }
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_LEQP_MADELEINE": {
     name: "LEQP Madeleine",
     captainsHTML: `<div style="display:flex;gap:16px;flex-wrap:wrap;padding:10px 14px;background:var(--surface2);border:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:0.72rem;margin-bottom:12px;align-items:center;"><div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Captain</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent2);font-weight:700">&#11088; Jo Harris</span></div></div><div style="display:flex;flex-direction:column;gap:4px;flex:2;min-width:160px"><span style="font-size:0.55rem;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase">Vice Captains</span><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="color:var(--accent3)">J Baggett | LEQP</span><span style="color:var(--accent3)">. Marlijn I LEQP</span></div></div></div>`,
     riders: [
-
+      { id:1, zwift_id:1132683, name:'Thomas Bultjer (LEQP) ', sprint:9.3, oneMin:5.3, fiveMin:3.6, twentyMin:3.1, watt:275, weight:88.0, selected: false, w5s:815, w10s:0, w15s:769, w30s:596, w1min:463, w2min:369, w5min:319, w10min:0, w20min:275, w30min:0 },
+      { id:2, zwift_id:1342514, name:'Carlo Bloem', sprint:13.2, oneMin:6.2, fiveMin:4.3, twentyMin:3.7, watt:269, weight:71.0, selected: false, w5s:964, w10s:0, w15s:886, w30s:708, w1min:453, w2min:371, w5min:316, w10min:0, w20min:269, w30min:0 },
+      { id:3, zwift_id:1439317, name:'Jamie Carpenter (LEQP x STAGES)', sprint:7.3, oneMin:5.7, fiveMin:4.2, twentyMin:3.5, watt:239, weight:67.7, selected: false, w5s:496, w10s:0, w15s:469, w30s:423, w1min:384, w2min:339, w5min:283, w10min:0, w20min:239, w30min:0 }
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_LEQP_TOURMALET": {
