@@ -337,6 +337,8 @@ const ZWIFT_ROUTES = [
   { name: 'Miles of Isles', world: 'Watopia', distance: 27.2, elevation: 161, leadIn: 1.8, profile: 'Flat', flatKm: 22.8 },
   { name: 'Better Lap Than Never', world: 'Watopia', distance: 15.1, elevation: 185, leadIn: 35.3, profile: 'Hilly', flatKm: 6.6 },
   { name: 'Island Interlude', world: 'Watopia', distance: 49.2, elevation: 254, leadIn: 0.9, profile: 'Flat', flatKm: 41.3 },
+  { name: 'Richmond Circuit', world: 'Richmond', distance: 16.3, elevation: 127, leadIn: 0.2, profile: 'Rolling', flatKm: 9.8 },
+  { name: 'Richmond Circuit Reverse', world: 'Richmond', distance: 16.3, elevation: 127, leadIn: 0.0, profile: 'Rolling', flatKm: 9.8 },
 ];
 
 // Give each route an id and initialize as selected
@@ -2295,7 +2297,7 @@ function toggleCollapsible(header) {
 // INIT & STORAGE
 // ═══════════════════════════════════════════════════════
 
-const APP_VERSION = 'v1.3.252'; // bump this on every update
+const APP_VERSION = 'v1.3.253'; // bump this on every update
 const RIDERS_VERSION = 'v5.1'; // bump this whenever the built-in roster changes
 
 function saveToStorage() {
