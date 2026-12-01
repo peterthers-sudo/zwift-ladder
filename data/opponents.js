@@ -15,7 +15,7 @@ const OPPONENT_LIBRARY = {
     positionInRung: 2,
     name: "ART Cuatro Bolas",
     riders: [
-      { id: 6171490, name: "Lee Radford (ART) ", weight: 83.0, watt: 261, wkg: 3.1, w5s: 1278, w10s: 0, w15s: 996, w30s: 703, w1min: 482, w2min: 351, w5min: 304, w10min: 0, w20min: 261, w30min: 0, wkg5s: 15.2, wkg10s: 0.0, wkg15s: 12.0, wkg30s: 8.5, wkg1min: 5.8, wkg2min: 4.2, wkg5min: 3.6, wkg10min: 0.0, wkg20min: 3.1, wkg30min: 0.0 }
+
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_ART_OSMIUM": {
@@ -24,8 +24,7 @@ const OPPONENT_LIBRARY = {
     positionInRung: 4,
     name: "ART Osmium",
     riders: [
-      { id: 78090, name: "Chris Marshall (ART)", weight: 0.0, watt: 216, wkg: 2.6, w5s: 464, w10s: 0, w15s: 453, w30s: 420, w1min: 368, w2min: 312, w5min: 259, w10min: 0, w20min: 216, w30min: 0, wkg5s: 5.7, wkg10s: 0.0, wkg15s: 5.5, wkg30s: 5.2, wkg1min: 4.5, wkg2min: 3.9, wkg5min: 3.2, wkg10min: 0.0, wkg20min: 2.6, wkg30min: 0.0 },
-      { id: 257544, name: "Matt Mangan (ART)", weight: 86.6, watt: 229, wkg: 2.8, w5s: 528, w10s: 0, w15s: 450, w30s: 410, w1min: 378, w2min: 313, w5min: 271, w10min: 0, w20min: 229, w30min: 0, wkg5s: 6.5, wkg10s: 0.0, wkg15s: 5.4, wkg30s: 4.9, wkg1min: 4.6, wkg2min: 3.8, wkg5min: 3.3, wkg10min: 0.0, wkg20min: 2.8, wkg30min: 0.0 }
+
     ]
   },
   "VIEW_SOURCE_LADDER_CYCLERACING_CLUB_TEAMVIEW_ATGNI_ALLOY": {
